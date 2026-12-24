@@ -1,0 +1,32 @@
+== R1=12 RINF=40
+ROUCHE: exactly one zero of D in |omega-W0|<RHO, Im omega>0
+box: max width/|D| pointwise       0.00058166452505941974
+box: max width/|D| per cell        0.018095365139139639
+omega* re (centre)                 0.4393965939647641
+omega* im (centre)                 0.0024280457618938715
+omega* radius                      1.7548152064178484e-07
+CERTIFIED
+== R1=16 RINF=40
+ROUCHE: exactly one zero of D in |omega-W0|<RHO, Im omega>0
+box: max width/|D| pointwise       0.010686209941449226
+box: max width/|D| per cell        0.028199856102365632
+omega* re (centre)                 0.43939659373980428
+omega* im (centre)                 0.0024280487750955588
+omega* radius                      3.223916977623884e-06
+CERTIFIED
+== R1=14 RINF=36
+ROUCHE: exactly one zero of D in |omega-W0|<RHO, Im omega>0
+box: max width/|D| pointwise       0.00028433843235577903
+box: max width/|D| per cell        0.016731724962983953
+omega* re (centre)                 0.43939659255861985
+omega* im (centre)                 0.0024280461570529645
+omega* radius                      8.6067449017424857e-08
+CERTIFIED
+== R1=14 RINF=48
+ROUCHE: exactly one zero of D in |omega-W0|<RHO, Im omega>0
+box: max width/|D| pointwise       0.00068973687802323434
+box: max width/|D| per cell        0.018348357613560899
+omega* re (centre)                 0.43939659255856561
+omega* im (centre)                 0.0024280461570046668
+omega* radius                      2.1572868022212609e-07
+CERTIFIED

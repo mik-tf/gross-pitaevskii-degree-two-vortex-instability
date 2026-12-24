@@ -1,0 +1,31 @@
+{
+  "title": "Spectral instability of the degree-two vortex of the Gross-Pitaevskii equation on the plane",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/gross-pitaevskii-degree-two-vortex-instability",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "The paper proves, with computer assistance, that the vortex of degree two of the Gross-Pitaevskii equation on the whole plane is spectrally unstable. In the angular channel m = 2 of the linearized operator, an explicit disc of radius 0.0015 contains exactly one eigenvalue, and its imaginary part is at least 0.00242793. The proof encloses the vortex profile on the half line, constructs the decaying solutions at infinity by a contraction with explicit constants, and applies Rouché's theorem to an Evans function computed in interval arithmetic. A second program on separate interval software confirms the enclosure. The result concerns the linearized equation only.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Gross-Pitaevskii equation",
+    "vortex",
+    "spectral instability",
+    "Evans function",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

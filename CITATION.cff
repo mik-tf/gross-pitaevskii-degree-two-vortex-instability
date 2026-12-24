@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Spectral instability of the degree-two vortex of the Gross-Pitaevskii equation on the plane"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: 2026-12-24
+version: "1.0"
+repository-code: "https://github.com/mik-tf/gross-pitaevskii-degree-two-vortex-instability"
+license: CC-BY-4.0
+keywords:
+  - Gross-Pitaevskii equation
+  - vortex
+  - spectral instability
+  - Evans function
+  - computer-assisted proof
+  - interval arithmetic

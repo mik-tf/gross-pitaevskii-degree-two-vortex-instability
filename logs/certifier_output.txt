@@ -1,0 +1,48 @@
+A_lo (f ~ A r^2)                   0.1530991028595281
+A_hi                               0.15309910285955652
+max width f on [1/2,R1]            1.5858370538968103e-07
+width f at R1                      1.5858370538968103e-07
+tail coeff a_1 (lo)                -2.0000000000000009
+tail coeff a_2 (lo)                -6.0000000000000115
+tail coeff a_3 (lo)                -68.000000000000227
+tail coeff a_4 (lo)                -1514.0000000000082
+|f(R1)-g_N(R1)| <=                 8.1410956864758077e-08
+residual constant * s1^6           18.149243514404919
+tail barrier margin                1.6319763036529196
+tail zero-order coeff Q >=         1.9380984985174075
+tail constant DEL (r^-8)           127.65448662821667
+W0 re                              0.43897000000000003
+W0 im                              0.0024299999999999999
+RHO                                0.0015
+k re                               0.30348959065166309
+k im                               0.0016091761333905895
+K re                               1.4464105420619209
+disc: Re Q >=                      1.091498151462909
+disc: Re k >=                      0.30249574010182534
+disc: Re K >=                      1.4462013767108279
+left 2-form radius at R1           3.2720532156243654e-07
+Jost remainder slow at RINF        3.8414957589053921e-09
+Jost remainder fast at RINF        7.835176970667006e-10
+right 2-form radius at RINF        6.201738318725723e-09
+right 2-form radius at R1          8.6895671990206692e-06
+D_0 = -2.860213320448e-02 -1.702096372807e-02 i
+D_1 = 9.955265316674e-02 +6.133100802802e-02 i
+D_2 = 2.646501084296e-03 -3.565864828427e-03 i
+D_3 = -6.160953066490e-05 -5.467118159655e-05 i
+D_4 = -7.226460010658e-07 +6.839699180684e-07 i
+D_5 = 5.469529992206e-09 +6.905579427042e-09 i
+D_6 = 5.107680412765e-11 -3.341406131284e-11 i
+D_7 = -1.609859315890e-13 -3.055398113269e-13 i
+D_8 = -1.524229519578e-15 +6.197190031545e-16 i
+D ball radius                      7.4403816239074805e-06
+|D_1| >=                           0.11374977607910834
+|D_0| + higher + ball <=           0.042099190281648796
+ROUCHE: exactly one zero of D in |omega-W0|<RHO, Im omega>0
+box: min |D| over contour >=       0.04134103421314287
+box: max width/|D| pointwise       0.00035673516737852489
+box: max width/|D| per cell        0.017870385840052985
+BOX WINDING: W = 1 (simple zero lies inside the box, unique in the disc)
+omega* re (centre)                 0.43939659255855656
+omega* im (centre)                 0.0024280461570040644
+omega* radius                      1.0762324302295645e-07
+CERTIFIED

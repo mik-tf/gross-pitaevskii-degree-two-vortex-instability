@@ -1,0 +1,19 @@
+independent verifier: mpmath 1.2.1 iv.dps = 30
+A* in [0.153099102859539321418848903, 0.153099102859539321418850904]
+  lower end turns down before r=36.0, upper end passes 1 before r=38.25
+f(20) = 0.994961372034032232 width 3.73E-14
+tail at r=20: |f-g| <= 2.6474E-12  margin >= 1.81984  zero-order coeff >= 1.9698443
+profile done
+  Jost slow: contraction 0.1217, error at r=60 <= 1.465E-13
+  Jost fast: contraction 0.02545, error at r=60 <= 2.408E-14
+crude bounds on |omega-W0| <= 0.1: |L| <= 1.493E+55  |D| <= 1.163E+57
+16 point evaluations done
+zero of the linear part: |D_0/D_1| = 0.000427019574812
+ball |D - Taylor polynomial| / (|D_1| r_B) <= 2.549E-8
+Rouche on |omega-W0| = 0.0015: other terms / linear term <= 0.34416581 < 1
+winding on circle radius 0.0015, 256 arcs: in [0.999999999999999, 1.00000000000001], min |D|/(|D_1| r_B) >= 0.703169
+winding on square half-width 0.001, 256 cells: in [0.999999999999999, 1.00000000000001], min |D|/(|D_1| r_B) >= 0.372872
+omega* = 0.439396592191827761 + 0.00242804599537156023 i, radius <= 2.754E-10
+distance to the centre certified in C: <= 6.68987E-10 (< 1.0763e-7)
+Im omega* >= 0.00242804581551844
+INDEPENDENTLY VERIFIED: exactly one eigenvalue in |omega - (0.43897+0.00243i)| < 0.0015, and it is unstable

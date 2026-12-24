@@ -1,0 +1,27 @@
+Sabotage runs of code/gp_deg2_indep_iv.py: one fault is put into a copy, which must then refuse to certify.
+
+== fault: centrifugal
+365c365
+<     x15, x25 = iv.mpf(63) / 4, iv.mpf(1) / 4
+---
+>     x15, x25 = iv.mpf(59) / 4, iv.mpf(1) / 4
+543c543
+<             M[0][0] += iv.mpf(63) / 4
+---
+>             M[0][0] += iv.mpf(59) / 4
+-- last lines
+ball |D - Taylor polynomial| / (|D_1| r_B) <= 2.176E-8
+NOT VERIFIED: Rouche: [3.5164189421935980371120560954731503, 3.5164189421935980371120560954731503]
+cpu 159.488 wall 395.943
+exit 1
+
+== fault: centre
+40c40
+< W0 = (iv.mpf("0.43897"), iv.mpf("0.00243"))   # centre of the disc B
+---
+> W0 = (iv.mpf("0.44500"), iv.mpf("0.00243"))   # centre of the disc B
+-- last lines
+ball |D - Taylor polynomial| / (|D_1| r_B) <= 1.145E-8
+NOT VERIFIED: Rouche: [3.6528224099911905486912649760497267, 3.6528224099911905486912649760497267]
+cpu 159.807 wall 391.433
+exit 1
