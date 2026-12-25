@@ -2,7 +2,7 @@
 title: 'Will a double whirlpool stay whole? An introduction to a computer-assisted proof'
 description: "An introduction, almost without equations, to a computer-assisted proof that the double vortex of the Gross-Pitaevskii equation is unstable."
 author: "Michaël Perreault"
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -23,7 +23,7 @@ header-includes:
 
 **Keywords.** superfluid; quantized vortex; instability; computer-assisted proof; interval arithmetic; introductory text.
 
-*Version 1.0, 2026-12-24. CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25619370](https://doi.org/10.5281/zenodo.25619370). CC BY 4.0.*
 
 # Whirlpools that come in whole numbers {#sec.whirlpools .unnumbered}
 

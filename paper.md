@@ -2,7 +2,7 @@
 title: "Spectral instability of the degree-two vortex of the Gross-Pitaevskii equation on the plane"
 author: "Michaël Perreault"
 description: "A computer-assisted proof that the degree-two Gross-Pitaevskii vortex on the whole plane has exactly one unstable eigenvalue in an explicit disc of its quadrupole channel, with a certified value."
-date: "2026-12-24"
+date: "2026-12-25"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -30,7 +30,7 @@ The proof is computer assisted. It encloses the vortex profile with all error te
 
 **Keywords.** Gross-Pitaevskii equation, quantized vortex, spectral instability, Evans function, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-24. CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25619370](https://doi.org/10.5281/zenodo.25619370). CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -564,7 +564,7 @@ The code and data are archived in the repository
 
 <https://github.com/mik-tf/gross-pitaevskii-degree-two-vortex-instability>
 
-The code and data are archived at https://github.com/mik-tf/gross-pitaevskii-degree-two-vortex-instability; the archived DOI is added in version 1.0.1. File names below are relative to the folder of the paper.
+The code and data are archived at https://github.com/mik-tf/gross-pitaevskii-degree-two-vortex-instability (DOI: 10.5281/zenodo.25619370). File names below are relative to the folder of the paper.
 
 - `code/gp_deg2_evans_cert.c` is the first program and proves Theorem \ref{thm.main}, Lemma \ref{lem.tail} and the numerical hypotheses of Lemma \ref{lem.jost}. It runs in less than a second on one core. Its output is `logs/certifier_output.txt`.
 - `code/gp_deg2_indep_iv.py` is the second program and proves Theorem \ref{thm.second}. In our run it took about six minutes of elapsed time on a shared machine. Its output is `logs/indep_iv_output.txt`.
